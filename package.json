@@ -1,0 +1,11 @@
+{
+  "name": "duarte-portfolio",
+  "version": "1.0.0",
+  "description": "Personal Portfolio - Duarte Silva",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Duarte Silva",
+  "license": "ISC"
+}
